@@ -1,0 +1,23 @@
+ClaudesCam V1 - install
+
+1. You need BepInEx 5 (64-bit) in your Gorilla Tag folder first.
+   Get it from https://github.com/BepInEx/BepInEx/releases
+   Unzip it so winhttp.dll sits next to "Gorilla Tag.exe", then run the game once.
+
+2. Unzip this whole zip into your Gorilla Tag folder.
+   The mod ends up at BepInEx\plugins\ClaudesCam\ClaudesCamV1.dll
+
+   Steam:   C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag
+   Oculus:  C:\Program Files\Oculus\Software\Software\another-axiom-gorilla-tag
+
+3. Start the game. The camera shows up in front of you.
+
+Controls
+  grip near it ........ grab (let go = it floats)
+  both grips .......... resize
+  hold X (left) ....... wrist menu
+  hold Y (left) 2s .... bring the camera back
+  F6 on keyboard ...... turn the mod on/off
+
+Everything is local, nobody else sees the camera.
+Use it in modded / private lobbies.
