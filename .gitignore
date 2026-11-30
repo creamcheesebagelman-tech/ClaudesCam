@@ -1,0 +1,12 @@
+# build output (has paths from your own pc in it)
+bin/
+obj/
+
+# player download zip, goes on the releases page instead
+release/
+
+# your local game folder
+gamepath.txt
+
+# game / BepInEx dlls never go in the repo
+*.dll
